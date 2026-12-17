@@ -2,31 +2,33 @@
  // Define card data with real couple images from Unsplash and romantic messages
 const cardData = [
     { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1691030255934-45db499c25b0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "image"
-    },
-    { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1661964087689-ac4784c98004?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "message",
-        message: "Your smile is my favorite notification ♥"
-    },
-    { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1661964459043-9a346662cdaf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "image" 
-    },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1699909539364-140f49181b4b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "message",
-        message: "In a world of billions, you're my one in infinity ✨"
-    },
-    { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1691030256235-47d75d5890b9?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "image" 
-    },
-    { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1691030256206-b7398c8bfc49?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "message",
-        message: "Every love song makes sense when I think of you 🎵"
+        {
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4c60d6fedd8290d81f5d362432ea2932.jpg",
+    type: "image"
+},
+{
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4db445a4f3610b52a8773616afa49a63.jpg",
+    type: "message",
+    message: "Your smile is my favorite notification ♥"
+},
+{
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/55a4167e7b53c8904efa7ba98f549877.jpg",
+    type: "image"
+},
+{
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/e14a98dd28dde8a828991f7f060db1db.jpg",
+    type: "message",
+    message: "In a world of billions, you're my one in infinity ✨"
+},
+{
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/f8f3056b95155e83bbf7dec9f2c420e9.jpg",
+    type: "image"
+},
+{
+    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/fb257412769d1bc34183a67d98b64f21%20(1).jpg",
+    type: "message",
+    message: "Every beautiful memory begins with us 💕"
+}
     },
     { 
         frontImage: "https://plus.unsplash.com/premium_photo-1691030256416-3d4613ec82cf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
