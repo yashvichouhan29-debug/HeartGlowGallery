@@ -2,62 +2,63 @@
  // Define card data with real couple images from Unsplash and romantic messages
 const cardData = [
     
-        {
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4c60d6fedd8290d81f5d362432ea2932.jpg",
-    type: "image"
-},
-{
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4db445a4f3610b52a8773616afa49a63.jpg",
-    type: "message",
-    message: "Your smile is my favorite notification ♥"
-},
-{
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/55a4167e7b53c8904efa7ba98f549877.jpg",
-    type: "image"
-},
-{
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/e14a98dd28dde8a828991f7f060db1db.jpg",
-    type: "message",
-    message: "In a world of billions, you're my one in infinity ✨"
-},
-{
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/f8f3056b95155e83bbf7dec9f2c420e9.jpg",
-    type: "image"
-},
-{
-    frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/fb257412769d1bc34183a67d98b64f21%20(1).jpg",
-    type: "message",
-    message: "Every beautiful memory begins with us 💕"
-}
+        
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4c60d6fedd8290d81f5d362432ea2932.jpg",
+        type: "image"
     },
-    { 
-        frontImage: "https://plus.unsplash.com/premium_photo-1691030256416-3d4613ec82cf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "image" 
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4db445a4f3610b52a8773616afa49a63.jpg",
+        type: "message",
+        message: "Your smile is my favorite notification ♥"
     },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/55a4167e7b53c8904efa7ba98f549877.jpg",
+        type: "image"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/e14a98dd28dde8a828991f7f060db1db.jpg",
+        type: "message",
+        message: "In a world of billions, you're my one in infinity ✨"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/f8f3056b95155e83bbf7dec9f2c420e9.jpg",
+        type: "image"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/fb257412769d1bc34183a67d98b64f21%20(1).jpg",
+        type: "message",
+        message: "Every beautiful memory begins with us 💕"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/05cf6727a6cfaae8f620cf8c963b6367.jpg",
+        type: "image"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/2c1d2ab1c5d5e813ce57474e5e086990.jpg",
         type: "message",
         message: "You're the reason I believe in fairy tales 🌟"
     },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1726068987563-024f37420899?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "message",
-        message: "My heart skips a beat every time I see your name 💕"
-    },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1688850771088-ea838f3ed5ce?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/6801c257719ff0d906306ef262946c6e.jpg",
         type: "image"
     },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1648724145806-2dd46cd02ea6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/769047f075ad326db010310cfc22faea.jpg",
+        type: "message",
+        message: "Every moment becomes special with a beautiful memory ✨"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/9517e366fd25979cc777f137791d80cb.jpg",
+        type: "image"
+    },
+    {
+        frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/df88de9532892df879b3880a88a35b32.jpg",
         type: "message",
         message: "You're my today and all of my tomorrows 🌙"
-    },
-    { 
-        frontImage: "https://images.unsplash.com/photo-1693673556023-ecdeb0a8ebf2?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        type: "image"
     }
 ];
+
 
         // Track interaction for each card
         let cardInteractions = new Array(cardData.length).fill(false);
