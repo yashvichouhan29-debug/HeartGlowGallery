@@ -2,7 +2,6 @@
  // Define card data with real couple images from Unsplash and romantic messages
 const cardData = [
     
-        
     {
         frontImage: "https://yashvichouhan29-debug.github.io/HeartGlowGallery/4c60d6fedd8290d81f5d362432ea2932.jpg",
         type: "image"
